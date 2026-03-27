@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tabella Articolazioni e Muscoli</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f4f7f6;
+            margin: 0;
+            padding: 20px;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+        h1 {
+            text-align: center;
+            color: #2c3e50;
+            margin-bottom: 20px;
+            border-bottom: 3px solid #3498db;
+            padding-bottom: 10px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+            font-size: 0.95rem;
+        }
+        th, td {
+            padding: 12px 15px;
+            text-align: left;
+            border-bottom: 1px solid #e0e0e0;
+        }
+        th {
+            background-color: #3498db;
+            color: white;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            position: sticky;
+            top: 0;
+        }
+        tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+        tr:hover {
+            background-color: #f1f1f1;
+        }
+        .articolazione-header {
+            background-color: #ecf0f1 !important;
+            font-weight: bold;
+            color: #2c3e50;
+        }
+        @media print {
+            body {
+                background-color: #fff;
+                padding: 0;
+            }
+            .container {
+                box-shadow: none;
+                padding: 0;
+                max-width: 100%;
+            }
+            th {
+                background-color: #3498db !important;
+                color: white !important;
+                -webkit-print-color-adjust: exact;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Schema Anatomico: Movimenti e Antagonisti</h1>
+    
+    <table>
+        <thead>
+            <tr>
+                <th>Movimento</th>
+                <th>Muscoli Agonisti</th>
+                <th>Muscoli Antagonisti</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr class="articolazione-header"><td colspan="3">CAVIGLIA (Tibio-Tarsica)</td></tr>
+            <tr>
+                <td>Plantarflessione</td>
+                [span_0](start_span)<td>Tricipite surale (Soleo, Gastrocnemio), Tibiale posteriore[span_0](end_span)</td>
+                <td>Tibiale anteriore, Estensore lungo dell'alluce e delle dita</td>
+            </tr>
+            <tr>
+                <td>Dorsiflessione</td>
+                [span_1](start_span)<td>Tibiale anteriore, Estensore lungo dell'alluce e delle dita[span_1](end_span)</td>
+                <td>Tricipite surale (Soleo, Gastrocnemio), Tibiale posteriore</td>
+            </tr>
+            <tr>
+                <td>Inversione</td>
+                [span_2](start_span)<td>Tibiale anteriore, Tibiale posteriore[span_2](end_span)</td>
+                <td>Peroniero lungo, Peroniero breve</td>
+            </tr>
+            <tr>
+                <td>Eversione</td>
+                [span_3](start_span)<td>Peroniero lungo, Peroniero breve[span_3](end_span)</td>
+                <td>Tibiale anteriore, Tibiale posteriore</td>
+            </tr>
+            <tr>
+                <td>Adduzione</td>
+                <td>Tibiale anteriore, Tibiale posteriore</td>
+                <td>Peroniero lungo, Peroniero breve</td>
+            </tr>
+            <tr>
+                <td>Abduzione</td>
+                <td>Peroniero lungo, Peroniero breve</td>
+                <td>Tibiale anteriore, Tibiale posteriore</td>
+            </tr>
+
+            <tr class="articolazione-header"><td colspan="3">GINOCCHIO</td></tr>
+            <tr>
+                <td>Flessione</td>
+                [span_4](start_span)<td>Bicipite femorale, Semimembranoso, Semitendinoso[span_4](end_span)</td>
+                <td>Quadricipite femorale</td>
+            </tr>
+            <tr>
+                <td>Estensione</td>
+                [span_5](start_span)<td>Quadricipite femorale (Retto femorale, Vasti)[span_5](end_span)</td>
+                <td>Bicipite femorale, Semimembranoso, Semitendinoso</td>
+            </tr>
+            <tr>
+                <td>Rotazione interna (flesso)</td>
+                [span_6](start_span)<td>Popliteo, Semimembranoso, Semitendinoso, Sartorio[span_6](end_span)</td>
+                <td>Bicipite femorale</td>
+            </tr>
+            <tr>
+                <td>Rotazione esterna (flesso)</td>
+                [span_7](start_span)<td>Bicipite femorale[span_7](end_span)</td>
+                <td>Popliteo, Semimembranoso, Semitendinoso, Sartorio</td>
+            </tr>
+
+            <tr class="articolazione-header"><td colspan="3">ANCA (Coxofemorale)</td></tr>
+            <tr>
+                <td>Flessione</td>
+                [span_8](start_span)<td>Ileo-psoas, Retto femorale[span_8](end_span)</td>
+                <td>Grande gluteo, Bicipite femorale, Semitendinoso, Semimembranoso</td>
+            </tr>
+            <tr>
+                <td>Estensione</td>
+                [span_9](start_span)<td>Grande gluteo, Bicipite femorale, Semitendinoso[span_9](end_span)</td>
+                <td>Ileo-psoas, Retto femorale</td>
+            </tr>
+            <tr>
+                <td>Abduzione</td>
+                [span_10](start_span)<td>Medio gluteo[span_10](end_span)</td>
+                <td>Grande adduttore, Adduttori, Gracile, Pettineo</td>
+            </tr>
+            <tr>
+                <td>Adduzione</td>
+                [span_11](start_span)<td>Grande adduttore, Adduttori, Gracile, Pettineo[span_11](end_span)</td>
+                <td>Medio gluteo</td>
+            </tr>
+            <tr>
+                <td>Rotazione interna</td>
+                [span_12](start_span)<td>Piccolo gluteo, Medio gluteo, TFL[span_12](end_span)</td>
+                <td>Piriforme, Otturatori, Gemelli, Quadrato del femore, Grande gluteo, Sartorio</td>
+            </tr>
+            <tr>
+                <td>Rotazione esterna</td>
+                [span_13](start_span)<td>Piriforme, Otturatori, Gemelli, Quadrato del femore, Grande gluteo, Sartorio[span_13](end_span)</td>
+                <td>Piccolo gluteo, Medio gluteo, TFL</td>
+            </tr>
+
+            <tr class="articolazione-header"><td colspan="3">BUSTO</td></tr>
+            <tr>
+                <td>Flessione</td>
+                [span_14](start_span)<td>Retto dell'addome, Obliquo interno/esterno[span_14](end_span)</td>
+                <td>Erettore della colonna, Trasversospinale</td>
+            </tr>
+            <tr>
+                <td>Estensione</td>
+                [span_15](start_span)<td>Erettore della colonna (Sacrospinale), Trasversospinale[span_15](end_span)</td>
+                <td>Retto dell'addome, Obliquo interno/esterno</td>
+            </tr>
+            <tr>
+                <td>Inclinazione laterale</td>
+                [span_16](start_span)<td>Erettore della colonna, Quadrato dei lombi, Obliqui[span_16](end_span)</td>
+                <td>Erettore della colonna, Quadrato dei lombi, Obliqui del lato opposto</td>
+            </tr>
+            <tr>
+                <td>Rotazione</td>
+                [span_17](start_span)<td>Obliquo interno/esterno, Trasversospinale[span_17](end_span)</td>
+                <td>Obliquo interno/esterno e Trasversospinale del lato opposto</td>
+            </tr>
+
+            <tr class="articolazione-header"><td colspan="3">SPALLA (Scapolo-Omerale)</td></tr>
+            <tr>
+                <td>Flessione</td>
+                [span_18](start_span)<td>Deltoide, Gran pettorale, Coracobrachiale[span_18](end_span)</td>
+                <td>Gran dorsale, Deltoide (posteriore), Grande rotondo</td>
+            </tr>
+            <tr>
+                <td>Estensione</td>
+                [span_19](start_span)<td>Gran dorsale, Deltoide, Grande rotondo[span_19](end_span)</td>
+                <td>Deltoide (anteriore), Gran pettorale, Coracobrachiale</td>
+            </tr>
+            <tr>
+                <td>Abduzione</td>
+                [span_20](start_span)<td>Deltoide, Sovraspinato[span_20](end_span)</td>
+                <td>Gran pettorale, Gran dorsale, Grande rotondo</td>
+            </tr>
+            <tr>
+                <td>Adduzione</td>
+                [span_21](start_span)<td>Gran pettorale, Gran dorsale, Grande rotondo[span_21](end_span)</td>
+                <td>Deltoide, Sovraspinato</td>
+            </tr>
+            <tr>
+                <td>Rotazione interna</td>
+                [span_22](start_span)<td>Sottoscapolare, Gran pettorale, Gran dorsale[span_22](end_span)</td>
+                <td>Infraspinato, Piccolo rotondo</td>
+            </tr>
+            <tr>
+                <td>Rotazione esterna</td>
+                [span_23](start_span)<td>Infraspinato (Sottospinato), Piccolo rotondo[span_23](end_span)</td>
+                <td>Sottoscapolare, Gran pettorale, Gran dorsale</td>
+            </tr>
+
+            <tr class="articolazione-header"><td colspan="3">GOMITO</td></tr>
+            <tr>
+                <td>Flessione</td>
+                [span_24](start_span)<td>Brachiale, Bicipite brachiale, Braccioradiale[span_24](end_span)</td>
+                <td>Tricipite brachiale</td>
+            </tr>
+            <tr>
+                <td>Estensione</td>
+                [span_25](start_span)<td>Tricipite brachiale[span_25](end_span)</td>
+                <td>Brachiale, Bicipite brachiale, Braccioradiale</td>
+            </tr>
+            <tr>
+                <td>Supinazione</td>
+                [span_26](start_span)<td>Bicipite brachiale, Supinatore[span_26](end_span)</td>
+                <td>Pronatore quadrato, Pronatore rotondo</td>
+            </tr>
+            <tr>
+                <td>Pronazione</td>
+                [span_27](start_span)<td>Pronatore quadrato, Pronatore rotondo[span_27](end_span)</td>
+                <td>Bicipite brachiale, Supinatore</td>
+            </tr>
+
+            <tr class="articolazione-header"><td colspan="3">POLSO (Radio-Carpica)</td></tr>
+            <tr>
+                <td>Flessione palmare</td>
+                [span_28](start_span)<td>Flessore radiale e ulnare del carpo, Palmare lungo[span_28](end_span)</td>
+                <td>Estensore radiale e ulnare del carpo</td>
+            </tr>
+            <tr>
+                <td>Estensione (Dorsiflessione)</td>
+                [span_29](start_span)<td>Estensore radiale del carpo (lungo/breve), Estensore ulnare[span_29](end_span)</td>
+                <td>Flessore radiale e ulnare del carpo, Palmare lungo</td>
+            </tr>
+            <tr>
+                <td>Abduzione (Deviazione radiale)</td>
+                [span_30](start_span)<td>Estensore radiale lungo del carpo, Radiale del carpo[span_30](end_span)</td>
+                <td>Estensore ulnare del carpo, Flessore ulnare del carpo</td>
+            </tr>
+            <tr>
+                <td>Adduzione (Deviazione ulnare)</td>
+                [span_31](start_span)<td>Estensore ulnare del carpo, Flessore ulnare del carpo[span_31](end_span)</td>
+                <td>Estensore radiale del carpo, Flessore radiale del carpo</td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+
+</body>
+</html>
